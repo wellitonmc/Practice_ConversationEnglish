@@ -1,0 +1,7 @@
+{
+  "name": "Fluentify AI: English Conversation Practice",
+  "description": "An interactive web application for Brazilian Portuguese speakers to practice real-time English conversations with an AI tutor. Features daily life scenarios, pronunciation feedback, and contextual vocabulary expansion to help users achieve fluency.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
